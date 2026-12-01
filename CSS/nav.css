@@ -16,7 +16,8 @@ nav a {
     height: 100%;               
     box-sizing: border-box;     
     background-color: #41E2A6;  
-    color: black;            /* text color */   
+    color: black;
+    border: 2px solid black;               
     padding: 16px;              
     text-align: center;         
     text-decoration: none;      
